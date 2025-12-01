@@ -453,6 +453,13 @@ declare module 'astro:content' {
   collection: "docs";
   data: InferEntrySchema<"docs">
 } & { render(): Render[".mdx"] };
+"portal/video/Camera/The Next Level/record-camera.mdx": {
+	id: "portal/video/Camera/The Next Level/record-camera.mdx";
+  slug: "portal/video/camera/the-next-level/record-camera";
+  body: string;
+  collection: "docs";
+  data: InferEntrySchema<"docs">
+} & { render(): Render[".mdx"] };
 "portal/video/Camera/The Next Level/secondary.mdx": {
 	id: "portal/video/Camera/The Next Level/secondary.mdx";
   slug: "portal/video/camera/the-next-level/secondary";
