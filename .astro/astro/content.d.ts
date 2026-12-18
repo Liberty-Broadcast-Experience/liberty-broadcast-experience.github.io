@@ -222,6 +222,13 @@ declare module 'astro:content' {
   collection: "docs";
   data: InferEntrySchema<"docs">
 } & { render(): Render[".mdx"] };
+"portal/general/lira-crewing.mdx": {
+	id: "portal/general/lira-crewing.mdx";
+  slug: "portal/general/lira-crewing";
+  body: string;
+  collection: "docs";
+  data: InferEntrySchema<"docs">
+} & { render(): Render[".mdx"] };
 "portal/general/student-guide.mdx": {
 	id: "portal/general/student-guide.mdx";
   slug: "portal/general/student-guide";
